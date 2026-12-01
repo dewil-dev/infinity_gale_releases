@@ -53,3 +53,22 @@ WARNING: Formatting data erases all personal data.
 ## Special Thanks
 
 - @Tai_n08
+
+## Optional GApps
+
+GApps for ARM64 Android 17 have been tested and confirmed working.
+
+After sideloading the ROM, reboot into recovery and sideload
+the compatible GApps package before the first system boot.
+
+## Optional Root
+
+KernelSU works with the compatible Priestess kernel
+previously tested on Evolution X Android 17.
+
+The default Mayuri kernel remains unchanged.
+Root is optional and not included in the ROM.
+
+## Screenshots
+
+https://t.me/whytezz_files/51?single
