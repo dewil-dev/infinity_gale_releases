@@ -72,3 +72,7 @@ Root is optional and not included in the ROM.
 ## Screenshots
 
 https://t.me/whytezz_files/51?single
+
+## Root & Custom Kernel Guide
+
+[Full Root and Kernel Installation Guide (EN/RU)](ROOT_AND_KERNEL.md)
